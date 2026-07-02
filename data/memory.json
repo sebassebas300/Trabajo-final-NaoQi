@@ -1,0 +1,5329 @@
+[
+  {
+    "timestamp": "2026-06-30T16:25:59",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:25:59",
+    "type": "motor_orientation",
+    "payload": {
+      "target": 0.1,
+      "orientation": 0.057,
+      "message": "Movimiento simulado: cabeza orientada a 0.06."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:25:59",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 1,
+      "last_confidence": 0.9159,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:25:59",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 1."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:25:59",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 1.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:25:59",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9159,
+          "bbox": [
+            66,
+            0,
+            638,
+            478
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:25:59",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:25:59",
+    "type": "gui_log",
+    "payload": "Se registró 1 persona."
+  },
+  {
+    "timestamp": "2026-06-30T16:25:59",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9155,
+          "bbox": [
+            81,
+            0,
+            617,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:25:59",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:25:59",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:25:59",
+    "type": "motor_orientation",
+    "payload": {
+      "target": 0.091,
+      "orientation": 0.068,
+      "message": "Movimiento simulado: cabeza orientada a 0.07."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:00",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 2,
+      "last_confidence": 0.9155,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:00",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 2."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:00",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 2.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:00",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9155,
+          "bbox": [
+            81,
+            0,
+            617,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:00",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:00",
+    "type": "gui_log",
+    "payload": "Se registró 1 persona."
+  },
+  {
+    "timestamp": "2026-06-30T16:26:04",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9057,
+          "bbox": [
+            62,
+            3,
+            590,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:04",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:04",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:04",
+    "type": "motor_orientation",
+    "payload": {
+      "target": 0.019,
+      "orientation": 0.039,
+      "message": "Movimiento simulado: cabeza orientada a 0.04."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:04",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 3,
+      "last_confidence": 0.9057,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:04",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 3."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:05",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 3.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:05",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9057,
+          "bbox": [
+            62,
+            3,
+            590,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:05",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:05",
+    "type": "gui_log",
+    "payload": "Se registró 1 persona."
+  },
+  {
+    "timestamp": "2026-06-30T16:26:06",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 1."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:09",
+    "type": "vision_detection",
+    "payload": {
+      "count": 2,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8862,
+          "bbox": [
+            76,
+            2,
+            570,
+            480
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "toothbrush",
+          "name_es": "cepillo de dientes",
+          "confidence": 0.4607,
+          "bbox": [
+            383,
+            122,
+            411,
+            321
+          ],
+          "category": "Higiene personal",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:09",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado. Detecto un objeto de higiene personal. Detecto multiples objetos. Recomiendo clasificarlos y registrarlos.",
+      "count": 2
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:09",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:10",
+    "type": "motor_orientation",
+    "payload": {
+      "target": 0.009,
+      "orientation": 0.029,
+      "message": "Movimiento simulado: cabeza orientada a 0.03."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:10",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 4,
+      "last_confidence": 0.8862,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:10",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 4."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:10",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 4.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:10",
+    "type": "inventory_register",
+    "payload": {
+      "name": "cepillo de dientes",
+      "category": "Higiene personal",
+      "count": 1,
+      "last_confidence": 0.4607,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:10",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró cepillo de dientes. Cantidad total: 1."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:10",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró cepillo de dientes. Cantidad total: 1.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:10",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registraron 1 persona y 1 cepillo de dientes.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8862,
+          "bbox": [
+            76,
+            2,
+            570,
+            480
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "toothbrush",
+          "name_es": "cepillo de dientes",
+          "confidence": 0.4607,
+          "bbox": [
+            383,
+            122,
+            411,
+            321
+          ],
+          "category": "Higiene personal",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:10",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:10",
+    "type": "gui_log",
+    "payload": "Se registraron 1 persona y 1 cepillo de dientes."
+  },
+  {
+    "timestamp": "2026-06-30T16:26:14",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 2."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:14",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8984,
+          "bbox": [
+            105,
+            0,
+            626,
+            478
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:15",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:15",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:15",
+    "type": "motor_orientation",
+    "payload": {
+      "target": 0.142,
+      "orientation": 0.098,
+      "message": "Movimiento simulado: cabeza orientada a 0.10."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:15",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 5,
+      "last_confidence": 0.8984,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:15",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 5."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:15",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 5.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:15",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8984,
+          "bbox": [
+            105,
+            0,
+            626,
+            478
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:15",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:15",
+    "type": "gui_log",
+    "payload": "Se registró 1 persona."
+  },
+  {
+    "timestamp": "2026-06-30T16:26:20",
+    "type": "vision_detection",
+    "payload": {
+      "count": 2,
+      "detections": [
+        {
+          "yolo_class": "spoon",
+          "name_es": "cuchara",
+          "confidence": 0.6989,
+          "bbox": [
+            228,
+            64,
+            315,
+            291
+          ],
+          "category": "Utensilios de cocina",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.5384,
+          "bbox": [
+            93,
+            141,
+            639,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:20",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado. Detecto utensilios de cocina. Puedo registrarlos en el inventario. Detecto multiples objetos. Recomiendo clasificarlos y registrarlos.",
+      "count": 2
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:20",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: cuchara."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:20",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.152,
+      "orientation": -0.052,
+      "message": "Movimiento simulado: cabeza orientada a -0.05."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:20",
+    "type": "inventory_register",
+    "payload": {
+      "name": "cuchara",
+      "category": "Utensilios de cocina",
+      "count": 1,
+      "last_confidence": 0.6989,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:20",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró cuchara. Cantidad total: 1."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:20",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró cuchara. Cantidad total: 1.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:20",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 6,
+      "last_confidence": 0.5384,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:20",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 6."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:20",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 6.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:20",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registraron 1 cuchara y 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "spoon",
+          "name_es": "cuchara",
+          "confidence": 0.6989,
+          "bbox": [
+            228,
+            64,
+            315,
+            291
+          ],
+          "category": "Utensilios de cocina",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.5384,
+          "bbox": [
+            93,
+            141,
+            639,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:20",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: cuchara."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:20",
+    "type": "gui_log",
+    "payload": "Se registraron 1 cuchara y 1 persona."
+  },
+  {
+    "timestamp": "2026-06-30T16:26:21",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 3."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:25",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8956,
+          "bbox": [
+            5,
+            2,
+            563,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:25",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:25",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:25",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.113,
+      "orientation": -0.063,
+      "message": "Movimiento simulado: cabeza orientada a -0.06."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:25",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 7,
+      "last_confidence": 0.8956,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:25",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 7."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:25",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 7.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:25",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8956,
+          "bbox": [
+            5,
+            2,
+            563,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:25",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:25",
+    "type": "gui_log",
+    "payload": "Se registró 1 persona."
+  },
+  {
+    "timestamp": "2026-06-30T16:26:28",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 4."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:30",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.3836,
+          "bbox": [
+            0,
+            261,
+            576,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:30",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:30",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:30",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.1,
+      "orientation": -0.081,
+      "message": "Movimiento simulado: cabeza orientada a -0.08."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:30",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 8,
+      "last_confidence": 0.3836,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:30",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 8."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:30",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 8.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:30",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.3836,
+          "bbox": [
+            0,
+            261,
+            576,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:30",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:30",
+    "type": "gui_log",
+    "payload": "Se registró 1 persona."
+  },
+  {
+    "timestamp": "2026-06-30T16:26:35",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.5124,
+          "bbox": [
+            0,
+            263,
+            585,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:35",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:35",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:35",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.086,
+      "orientation": -0.084,
+      "message": "Movimiento simulado: cabeza orientada a -0.08."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:35",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 9,
+      "last_confidence": 0.5124,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:35",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 9."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:35",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 9.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:35",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.5124,
+          "bbox": [
+            0,
+            263,
+            585,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:35",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:35",
+    "type": "gui_log",
+    "payload": "Se registró 1 persona."
+  },
+  {
+    "timestamp": "2026-06-30T16:26:36",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró cepillo de dientes. Cantidad total: 1."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:37",
+    "type": "nao_action",
+    "payload": {
+      "status": "idle",
+      "action": "NAO vuelve a estado idle."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:37",
+    "type": "gui_log",
+    "payload": "Deteccion automatica detenida."
+  },
+  {
+    "timestamp": "2026-06-30T16:26:43",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 5."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:50",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró cuchara. Cantidad total: 1."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:26:57",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 6."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:27:04",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 7."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:27:11",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 8."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:27:18",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 9."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:27:32",
+    "type": "stt_command",
+    "payload": {
+      "engine": "speech_recognition",
+      "text": "muestra el inventario"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:27:32",
+    "type": "react_trace",
+    "payload": {
+      "thought": "interpretar comando",
+      "action": "inventory",
+      "command": "muestra el inventario",
+      "intent": {
+        "intent": "inventory",
+        "object_name": "",
+        "category": ""
+      }
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:27:32",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta inventario."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:27:32",
+    "type": "react_trace",
+    "payload": {
+      "thought": "responder al usuario",
+      "action": "speak",
+      "result": "Inventario actual: persona | Persona | cantidad: 9 | fuente: YOLOv8 | cepillo de dientes | Higiene personal | cantidad: 1 | fuente: YOLOv8 | cuchara | Utensilios de cocina | cantidad: 1 | fuente: YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:27:32",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Inventario actual: persona | Persona | cantidad: 9 | fuente: YOLOv8 | cepillo de dientes | Higiene personal | cantidad: 1 | fuente: YOLOv8 | cuchara | Utensilios de cocina | cantidad: 1 | fuente: YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:27:32",
+    "type": "speech_text",
+    "payload": {
+      "text": "Inventario actual: persona | Persona | cantidad: 9 | fuente: YOLOv8 | cepillo de dientes | Higiene personal | cantidad: 1 | fuente: YOLOv8 | cuchara | Utensilios de cocina | cantidad: 1 | fuente: YOLOv8",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:27:32",
+    "type": "gui_log",
+    "payload": "Comando: muestra el inventario"
+  },
+  {
+    "timestamp": "2026-06-30T16:27:33",
+    "type": "gui_log",
+    "payload": "Inventario actual: persona | Persona | cantidad: 9 | fuente: YOLOv8 | cepillo de dientes | Higiene personal | cantidad: 1 | fuente: YOLOv8 | cuchara | Utensilios de cocina | cantidad: 1 | fuente: YOLOv8"
+  },
+  {
+    "timestamp": "2026-06-30T16:27:52",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Inventario actual: persona | Persona | cantidad: 9 | fuente: YOLOv8 | cepillo de dientes | Higiene personal | cantidad: 1 | fuente: YOLOv8 | cuchara | Utensilios de cocina | cantidad: 1 | fuente: YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:27:54",
+    "type": "react_trace",
+    "payload": {
+      "thought": "interpretar comando",
+      "action": "clear",
+      "command": "Limpia el inventario",
+      "intent": {
+        "intent": "clear",
+        "object_name": "",
+        "category": ""
+      }
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:27:54",
+    "type": "inventory_clear",
+    "payload": {}
+  },
+  {
+    "timestamp": "2026-06-30T16:27:54",
+    "type": "react_trace",
+    "payload": {
+      "thought": "responder al usuario",
+      "action": "speak",
+      "result": "Inventario limpiado correctamente."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:27:54",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Inventario limpiado correctamente."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:27:54",
+    "type": "speech_text",
+    "payload": {
+      "text": "Inventario limpiado correctamente.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:27:54",
+    "type": "gui_log",
+    "payload": "Inventario limpiado correctamente."
+  },
+  {
+    "timestamp": "2026-06-30T16:27:58",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Inventario limpiado correctamente."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:08",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO ejecuta escaneo del entorno."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:08",
+    "type": "gui_log",
+    "payload": "Deteccion automatica iniciada: captura y registro cada 5 segundos."
+  },
+  {
+    "timestamp": "2026-06-30T16:28:13",
+    "type": "vision_detection",
+    "payload": {
+      "count": 2,
+      "detections": [
+        {
+          "yolo_class": "spoon",
+          "name_es": "cuchara",
+          "confidence": 0.6315,
+          "bbox": [
+            241,
+            62,
+            301,
+            276
+          ],
+          "category": "Utensilios de cocina",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.5434,
+          "bbox": [
+            0,
+            210,
+            360,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:13",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado. Detecto utensilios de cocina. Puedo registrarlos en el inventario. Detecto multiples objetos. Recomiendo clasificarlos y registrarlos.",
+      "count": 2
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:13",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: cuchara."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:13",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.153,
+      "orientation": -0.126,
+      "message": "Movimiento simulado: cabeza orientada a -0.13."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:13",
+    "type": "inventory_register",
+    "payload": {
+      "name": "cuchara",
+      "category": "Utensilios de cocina",
+      "count": 1,
+      "last_confidence": 0.6315,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:13",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró cuchara. Cantidad total: 1."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:13",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró cuchara. Cantidad total: 1.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:13",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 1,
+      "last_confidence": 0.5434,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:13",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 1."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:13",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 1.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:13",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registraron 1 cuchara y 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "spoon",
+          "name_es": "cuchara",
+          "confidence": 0.6315,
+          "bbox": [
+            241,
+            62,
+            301,
+            276
+          ],
+          "category": "Utensilios de cocina",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.5434,
+          "bbox": [
+            0,
+            210,
+            360,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:13",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: cuchara."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:13",
+    "type": "gui_log",
+    "payload": "Se registraron 1 cuchara y 1 persona."
+  },
+  {
+    "timestamp": "2026-06-30T16:28:18",
+    "type": "vision_detection",
+    "payload": {
+      "count": 3,
+      "detections": [
+        {
+          "yolo_class": "spoon",
+          "name_es": "cuchara",
+          "confidence": 0.7072,
+          "bbox": [
+            207,
+            88,
+            272,
+            301
+          ],
+          "category": "Utensilios de cocina",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "spoon",
+          "name_es": "cuchara",
+          "confidence": 0.5586,
+          "bbox": [
+            189,
+            89,
+            272,
+            359
+          ],
+          "category": "Utensilios de cocina",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.4365,
+          "bbox": [
+            0,
+            241,
+            249,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:18",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado. Detecto utensilios de cocina. Puedo registrarlos en el inventario. Detecto multiples objetos. Recomiendo clasificarlos y registrarlos.",
+      "count": 3
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:18",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: cuchara."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:18",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.252,
+      "orientation": -0.196,
+      "message": "Movimiento simulado: cabeza orientada a -0.20."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:18",
+    "type": "inventory_register",
+    "payload": {
+      "name": "cuchara",
+      "category": "Utensilios de cocina",
+      "count": 2,
+      "last_confidence": 0.7072,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:18",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró cuchara. Cantidad total: 2."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:18",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró cuchara. Cantidad total: 2.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:18",
+    "type": "inventory_register",
+    "payload": {
+      "name": "cuchara",
+      "category": "Utensilios de cocina",
+      "count": 3,
+      "last_confidence": 0.5586,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:18",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró cuchara. Cantidad total: 3."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:18",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró cuchara. Cantidad total: 3.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:18",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 2,
+      "last_confidence": 0.4365,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:18",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 2."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:18",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 2.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:18",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registraron 2 unidades de cuchara y 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "spoon",
+          "name_es": "cuchara",
+          "confidence": 0.7072,
+          "bbox": [
+            207,
+            88,
+            272,
+            301
+          ],
+          "category": "Utensilios de cocina",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "spoon",
+          "name_es": "cuchara",
+          "confidence": 0.5586,
+          "bbox": [
+            189,
+            89,
+            272,
+            359
+          ],
+          "category": "Utensilios de cocina",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.4365,
+          "bbox": [
+            0,
+            241,
+            249,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:18",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: cuchara."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:18",
+    "type": "gui_log",
+    "payload": "Se registraron 2 unidades de cuchara y 1 persona."
+  },
+  {
+    "timestamp": "2026-06-30T16:28:20",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró cuchara. Cantidad total: 1."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:23",
+    "type": "vision_detection",
+    "payload": {
+      "count": 2,
+      "detections": [
+        {
+          "yolo_class": "spoon",
+          "name_es": "cuchara",
+          "confidence": 0.7315,
+          "bbox": [
+            218,
+            87,
+            280,
+            297
+          ],
+          "category": "Utensilios de cocina",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.3118,
+          "bbox": [
+            0,
+            227,
+            271,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:23",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado. Detecto utensilios de cocina. Puedo registrarlos en el inventario. Detecto multiples objetos. Recomiendo clasificarlos y registrarlos.",
+      "count": 2
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:23",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: cuchara."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:23",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.222,
+      "orientation": -0.206,
+      "message": "Movimiento simulado: cabeza orientada a -0.21."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:23",
+    "type": "inventory_register",
+    "payload": {
+      "name": "cuchara",
+      "category": "Utensilios de cocina",
+      "count": 4,
+      "last_confidence": 0.7315,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:23",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró cuchara. Cantidad total: 4."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:23",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró cuchara. Cantidad total: 4.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:23",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 3,
+      "last_confidence": 0.3118,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:23",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 3."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:23",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 3.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:23",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registraron 1 cuchara y 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "spoon",
+          "name_es": "cuchara",
+          "confidence": 0.7315,
+          "bbox": [
+            218,
+            87,
+            280,
+            297
+          ],
+          "category": "Utensilios de cocina",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.3118,
+          "bbox": [
+            0,
+            227,
+            271,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:23",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: cuchara."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:23",
+    "type": "gui_log",
+    "payload": "Se registraron 1 cuchara y 1 persona."
+  },
+  {
+    "timestamp": "2026-06-30T16:28:27",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 1."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:28",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.4288,
+          "bbox": [
+            0,
+            324,
+            438,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:28",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:28",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:28",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.316,
+      "orientation": -0.274,
+      "message": "Movimiento simulado: cabeza orientada a -0.27."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:28",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 4,
+      "last_confidence": 0.4288,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:28",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 4."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:28",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 4.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:28",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.4288,
+          "bbox": [
+            0,
+            324,
+            438,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:28",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:28",
+    "type": "gui_log",
+    "payload": "Se registró 1 persona."
+  },
+  {
+    "timestamp": "2026-06-30T16:28:33",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "fork",
+          "name_es": "tenedor",
+          "confidence": 0.8236,
+          "bbox": [
+            282,
+            56,
+            334,
+            311
+          ],
+          "category": "Utensilios de cocina",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:33",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto utensilios de cocina. Puedo registrarlos en el inventario.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:33",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: tenedor."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:33",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.037,
+      "orientation": -0.138,
+      "message": "Movimiento simulado: cabeza orientada a -0.14."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:33",
+    "type": "inventory_register",
+    "payload": {
+      "name": "tenedor",
+      "category": "Utensilios de cocina",
+      "count": 1,
+      "last_confidence": 0.8236,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:33",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró tenedor. Cantidad total: 1."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:33",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró tenedor. Cantidad total: 1.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:33",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 tenedor.",
+      "detections": [
+        {
+          "yolo_class": "fork",
+          "name_es": "tenedor",
+          "confidence": 0.8236,
+          "bbox": [
+            282,
+            56,
+            334,
+            311
+          ],
+          "category": "Utensilios de cocina",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:33",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: tenedor."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:33",
+    "type": "gui_log",
+    "payload": "Se registró 1 tenedor."
+  },
+  {
+    "timestamp": "2026-06-30T16:28:34",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró cuchara. Cantidad total: 2."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:38",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8963,
+          "bbox": [
+            36,
+            76,
+            523,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:38",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:38",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:38",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.127,
+      "orientation": -0.161,
+      "message": "Movimiento simulado: cabeza orientada a -0.16."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:38",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 5,
+      "last_confidence": 0.8963,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:38",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 5."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:38",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 5.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:38",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8963,
+          "bbox": [
+            36,
+            76,
+            523,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:38",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:38",
+    "type": "gui_log",
+    "payload": "Se registró 1 persona."
+  },
+  {
+    "timestamp": "2026-06-30T16:28:40",
+    "type": "nao_action",
+    "payload": {
+      "status": "idle",
+      "action": "NAO vuelve a estado idle."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:40",
+    "type": "gui_log",
+    "payload": "Deteccion automatica detenida."
+  },
+  {
+    "timestamp": "2026-06-30T16:28:41",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró cuchara. Cantidad total: 3."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:48",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 2."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:28:56",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró cuchara. Cantidad total: 4."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:29:03",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 3."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:29:10",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 4."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:24",
+    "type": "react_trace",
+    "payload": {
+      "thought": "interpretar comando",
+      "action": "clear",
+      "command": "Limpia el inventario",
+      "intent": {
+        "intent": "clear",
+        "object_name": "",
+        "category": ""
+      }
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:24",
+    "type": "inventory_clear",
+    "payload": {}
+  },
+  {
+    "timestamp": "2026-06-30T16:35:24",
+    "type": "react_trace",
+    "payload": {
+      "thought": "responder al usuario",
+      "action": "speak",
+      "result": "Inventario limpiado correctamente."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:24",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Inventario limpiado correctamente."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:24",
+    "type": "speech_text",
+    "payload": {
+      "text": "Inventario limpiado correctamente.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:24",
+    "type": "gui_log",
+    "payload": "Inventario limpiado correctamente."
+  },
+  {
+    "timestamp": "2026-06-30T16:35:29",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Inventario limpiado correctamente."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:37",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO ejecuta escaneo del entorno."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:37",
+    "type": "gui_log",
+    "payload": "Deteccion automatica iniciada: captura y registro cada 5 segundos."
+  },
+  {
+    "timestamp": "2026-06-30T16:35:51",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9204,
+          "bbox": [
+            3,
+            0,
+            573,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:51",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:51",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:51",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.1,
+      "orientation": -0.057,
+      "message": "Movimiento simulado: cabeza orientada a -0.06."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:51",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 1,
+      "last_confidence": 0.9204,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:51",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 1."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:51",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 1.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:51",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9204,
+          "bbox": [
+            3,
+            0,
+            573,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:51",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:51",
+    "type": "gui_log",
+    "payload": "Se registró 1 persona."
+  },
+  {
+    "timestamp": "2026-06-30T16:35:51",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9148,
+          "bbox": [
+            0,
+            1,
+            578,
+            480
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:51",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:51",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:51",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.097,
+      "orientation": -0.072,
+      "message": "Movimiento simulado: cabeza orientada a -0.07."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:51",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 2,
+      "last_confidence": 0.9148,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:51",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 2."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:51",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 2.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:51",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9148,
+          "bbox": [
+            0,
+            1,
+            578,
+            480
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:51",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:51",
+    "type": "gui_log",
+    "payload": "Se registró 1 persona."
+  },
+  {
+    "timestamp": "2026-06-30T16:35:56",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.7877,
+          "bbox": [
+            2,
+            5,
+            559,
+            478
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:56",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:56",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:56",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.123,
+      "orientation": -0.1,
+      "message": "Movimiento simulado: cabeza orientada a -0.10."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:56",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 3,
+      "last_confidence": 0.7877,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:56",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 3."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:56",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 3.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:56",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.7877,
+          "bbox": [
+            2,
+            5,
+            559,
+            478
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:56",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:35:56",
+    "type": "gui_log",
+    "payload": "Se registró 1 persona."
+  },
+  {
+    "timestamp": "2026-06-30T16:35:58",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 1."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:01",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.5308,
+          "bbox": [
+            1,
+            251,
+            426,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:01",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:01",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:01",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.333,
+      "orientation": -0.231,
+      "message": "Movimiento simulado: cabeza orientada a -0.23."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:01",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 4,
+      "last_confidence": 0.5308,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:01",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 4."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:01",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 4.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:01",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.5308,
+          "bbox": [
+            1,
+            251,
+            426,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:01",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:01",
+    "type": "gui_log",
+    "payload": "Se registró 1 persona."
+  },
+  {
+    "timestamp": "2026-06-30T16:36:05",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 2."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:06",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "spoon",
+          "name_es": "cuchara",
+          "confidence": 0.4567,
+          "bbox": [
+            333,
+            73,
+            389,
+            295
+          ],
+          "category": "Utensilios de cocina",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:06",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto utensilios de cocina. Puedo registrarlos en el inventario.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:06",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: cuchara."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:06",
+    "type": "motor_orientation",
+    "payload": {
+      "target": 0.128,
+      "orientation": -0.012,
+      "message": "Movimiento simulado: cabeza orientada a -0.01."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:06",
+    "type": "inventory_register",
+    "payload": {
+      "name": "cuchara",
+      "category": "Utensilios de cocina",
+      "count": 1,
+      "last_confidence": 0.4567,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:06",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró cuchara. Cantidad total: 1."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:06",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró cuchara. Cantidad total: 1.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:06",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 cuchara.",
+      "detections": [
+        {
+          "yolo_class": "spoon",
+          "name_es": "cuchara",
+          "confidence": 0.4567,
+          "bbox": [
+            333,
+            73,
+            389,
+            295
+          ],
+          "category": "Utensilios de cocina",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:06",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: cuchara."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:06",
+    "type": "gui_log",
+    "payload": "Se registró 1 cuchara."
+  },
+  {
+    "timestamp": "2026-06-30T16:36:11",
+    "type": "vision_detection",
+    "payload": {
+      "count": 0,
+      "detections": []
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:11",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "No detecto objetos de interes. Puedes intentar con otra imagen o registrar manualmente.",
+      "count": 0
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:11",
+    "type": "gui_log",
+    "payload": "No detecto objetos de interes. Puedes intentar con otra imagen o registrar manualmente."
+  },
+  {
+    "timestamp": "2026-06-30T16:36:13",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 3."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:16",
+    "type": "vision_detection",
+    "payload": {
+      "count": 2,
+      "detections": [
+        {
+          "yolo_class": "fork",
+          "name_es": "tenedor",
+          "confidence": 0.7067,
+          "bbox": [
+            365,
+            99,
+            401,
+            311
+          ],
+          "category": "Utensilios de cocina",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.4299,
+          "bbox": [
+            1,
+            3,
+            445,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:16",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado. Detecto utensilios de cocina. Puedo registrarlos en el inventario. Detecto multiples objetos. Recomiendo clasificarlos y registrarlos.",
+      "count": 2
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:16",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: tenedor."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:17",
+    "type": "motor_orientation",
+    "payload": {
+      "target": 0.197,
+      "orientation": 0.07,
+      "message": "Movimiento simulado: cabeza orientada a 0.07."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:17",
+    "type": "inventory_register",
+    "payload": {
+      "name": "tenedor",
+      "category": "Utensilios de cocina",
+      "count": 1,
+      "last_confidence": 0.7067,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:17",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró tenedor. Cantidad total: 1."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:17",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró tenedor. Cantidad total: 1.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:17",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 5,
+      "last_confidence": 0.4299,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:17",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 5."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:17",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 5.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:17",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registraron 1 tenedor y 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "fork",
+          "name_es": "tenedor",
+          "confidence": 0.7067,
+          "bbox": [
+            365,
+            99,
+            401,
+            311
+          ],
+          "category": "Utensilios de cocina",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.4299,
+          "bbox": [
+            1,
+            3,
+            445,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:17",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: tenedor."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:17",
+    "type": "gui_log",
+    "payload": "Se registraron 1 tenedor y 1 persona."
+  },
+  {
+    "timestamp": "2026-06-30T16:36:20",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 4."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:22",
+    "type": "vision_detection",
+    "payload": {
+      "count": 0,
+      "detections": []
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:22",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "No detecto objetos de interes. Puedes intentar con otra imagen o registrar manualmente.",
+      "count": 0
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:22",
+    "type": "gui_log",
+    "payload": "No detecto objetos de interes. Puedes intentar con otra imagen o registrar manualmente."
+  },
+  {
+    "timestamp": "2026-06-30T16:36:27",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.5719,
+          "bbox": [
+            1,
+            263,
+            445,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:27",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:27",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:27",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.303,
+      "orientation": -0.161,
+      "message": "Movimiento simulado: cabeza orientada a -0.16."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:27",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 6,
+      "last_confidence": 0.5719,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:27",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 6."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:27",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 6.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:27",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.5719,
+          "bbox": [
+            1,
+            263,
+            445,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:27",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:27",
+    "type": "gui_log",
+    "payload": "Se registró 1 persona."
+  },
+  {
+    "timestamp": "2026-06-30T16:36:32",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.4427,
+          "bbox": [
+            1,
+            265,
+            410,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:32",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:32",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:32",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.358,
+      "orientation": -0.24,
+      "message": "Movimiento simulado: cabeza orientada a -0.24."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:32",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 7,
+      "last_confidence": 0.4427,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:32",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 7."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:32",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 7.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:32",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.4427,
+          "bbox": [
+            1,
+            265,
+            410,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:32",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:32",
+    "type": "gui_log",
+    "payload": "Se registró 1 persona."
+  },
+  {
+    "timestamp": "2026-06-30T16:36:36",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró cuchara. Cantidad total: 1."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:37",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.4611,
+          "bbox": [
+            79,
+            290,
+            511,
+            477
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:37",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:37",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:37",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.078,
+      "orientation": -0.137,
+      "message": "Movimiento simulado: cabeza orientada a -0.14."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:37",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 8,
+      "last_confidence": 0.4611,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:37",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 8."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:37",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 8.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:37",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.4611,
+          "bbox": [
+            79,
+            290,
+            511,
+            477
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:37",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:37",
+    "type": "gui_log",
+    "payload": "Se registró 1 persona."
+  },
+  {
+    "timestamp": "2026-06-30T16:36:42",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.4244,
+          "bbox": [
+            1,
+            273,
+            619,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:42",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:42",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:42",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.031,
+      "orientation": -0.098,
+      "message": "Movimiento simulado: cabeza orientada a -0.10."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:42",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 9,
+      "last_confidence": 0.4244,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:42",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 9."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:42",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 9.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:42",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.4244,
+          "bbox": [
+            1,
+            273,
+            619,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:42",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:42",
+    "type": "gui_log",
+    "payload": "Se registró 1 persona."
+  },
+  {
+    "timestamp": "2026-06-30T16:36:44",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró tenedor. Cantidad total: 1."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:47",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.4442,
+          "bbox": [
+            84,
+            319,
+            529,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:47",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:47",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:47",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.042,
+      "orientation": -0.08,
+      "message": "Movimiento simulado: cabeza orientada a -0.08."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:47",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 10,
+      "last_confidence": 0.4442,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:47",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 10."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:47",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 10.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:47",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.4442,
+          "bbox": [
+            84,
+            319,
+            529,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:47",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:47",
+    "type": "gui_log",
+    "payload": "Se registró 1 persona."
+  },
+  {
+    "timestamp": "2026-06-30T16:36:52",
+    "type": "vision_detection",
+    "payload": {
+      "count": 2,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8589,
+          "bbox": [
+            0,
+            3,
+            491,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.3415,
+          "bbox": [
+            534,
+            44,
+            639,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:52",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado. Detecto multiples objetos. Recomiendo clasificarlos y registrarlos.",
+      "count": 2
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:52",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:52",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.233,
+      "orientation": -0.175,
+      "message": "Movimiento simulado: cabeza orientada a -0.17."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:52",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 11,
+      "last_confidence": 0.8589,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:52",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 11."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:52",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 11.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:52",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 12,
+      "last_confidence": 0.3415,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:52",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 12."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:52",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 12.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:52",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 2 unidades de persona.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8589,
+          "bbox": [
+            0,
+            3,
+            491,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.3415,
+          "bbox": [
+            534,
+            44,
+            639,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:52",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:52",
+    "type": "gui_log",
+    "payload": "Se registró 2 unidades de persona."
+  },
+  {
+    "timestamp": "2026-06-30T16:36:57",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.874,
+          "bbox": [
+            0,
+            0,
+            472,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:57",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:57",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:57",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.262,
+      "orientation": -0.215,
+      "message": "Movimiento simulado: cabeza orientada a -0.21."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:57",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 13,
+      "last_confidence": 0.874,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:57",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 13."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:57",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 13.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:57",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.874,
+          "bbox": [
+            0,
+            0,
+            472,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:57",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:36:57",
+    "type": "gui_log",
+    "payload": "Se registró 1 persona."
+  },
+  {
+    "timestamp": "2026-06-30T16:37:00",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 5."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:02",
+    "type": "vision_detection",
+    "payload": {
+      "count": 3,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.7633,
+          "bbox": [
+            115,
+            233,
+            639,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "toothbrush",
+          "name_es": "cepillo de dientes",
+          "confidence": 0.4073,
+          "bbox": [
+            203,
+            70,
+            287,
+            472
+          ],
+          "category": "Higiene personal",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.3587,
+          "bbox": [
+            152,
+            37,
+            639,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:02",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado. Detecto un objeto de higiene personal. Detecto multiples objetos. Recomiendo clasificarlos y registrarlos.",
+      "count": 3
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:02",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:02",
+    "type": "motor_orientation",
+    "payload": {
+      "target": 0.178,
+      "orientation": 0.011,
+      "message": "Movimiento simulado: cabeza orientada a 0.01."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:02",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 14,
+      "last_confidence": 0.7633,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:02",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 14."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:02",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 14.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:02",
+    "type": "inventory_register",
+    "payload": {
+      "name": "cepillo de dientes",
+      "category": "Higiene personal",
+      "count": 1,
+      "last_confidence": 0.4073,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:02",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró cepillo de dientes. Cantidad total: 1."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:02",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró cepillo de dientes. Cantidad total: 1.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:02",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 15,
+      "last_confidence": 0.3587,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:02",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 15."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:02",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 15.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:02",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registraron 2 unidades de persona y 1 cepillo de dientes.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.7633,
+          "bbox": [
+            115,
+            233,
+            639,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "toothbrush",
+          "name_es": "cepillo de dientes",
+          "confidence": 0.4073,
+          "bbox": [
+            203,
+            70,
+            287,
+            472
+          ],
+          "category": "Higiene personal",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.3587,
+          "bbox": [
+            152,
+            37,
+            639,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:02",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:02",
+    "type": "gui_log",
+    "payload": "Se registraron 2 unidades de persona y 1 cepillo de dientes."
+  },
+  {
+    "timestamp": "2026-06-30T16:37:07",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9232,
+          "bbox": [
+            0,
+            3,
+            517,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:07",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:07",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:07",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.192,
+      "orientation": -0.143,
+      "message": "Movimiento simulado: cabeza orientada a -0.14."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:07",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 16,
+      "last_confidence": 0.9232,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:07",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 16."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:07",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 16.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:07",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9232,
+          "bbox": [
+            0,
+            3,
+            517,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:07",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:07",
+    "type": "gui_log",
+    "payload": "Se registró 1 persona."
+  },
+  {
+    "timestamp": "2026-06-30T16:37:08",
+    "type": "nao_action",
+    "payload": {
+      "status": "idle",
+      "action": "NAO vuelve a estado idle."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:08",
+    "type": "gui_log",
+    "payload": "Deteccion automatica detenida."
+  },
+  {
+    "timestamp": "2026-06-30T16:37:15",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 6."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:23",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 7."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:30",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 8."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:37",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 9."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:44",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 10."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:51",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 11."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:37:58",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 12."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:38:06",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 13."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:38:13",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 14."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:38:21",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró cepillo de dientes. Cantidad total: 1."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:38:28",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 15."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:38:36",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 16."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:38:46",
+    "type": "react_trace",
+    "payload": {
+      "thought": "interpretar comando",
+      "action": "report",
+      "command": "Genera reporte del inventario",
+      "intent": {
+        "intent": "report",
+        "object_name": "",
+        "category": ""
+      }
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:38:46",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta inventario."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:38:46",
+    "type": "react_trace",
+    "payload": {
+      "thought": "responder al usuario",
+      "action": "speak",
+      "result": "Reporte de inventario generado correctamente. Total: 19 objetos. Categorias: 16 en Persona, 2 en Utensilios de cocina, 1 en Higiene personal. Detalle: 16 persona (Persona); 1 cuchara (Utensilios de cocina); 1 tenedor (Utensilios de cocina); 1 cepillo de dientes (Higiene personal)."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:38:46",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Reporte de inventario generado correctamente. Total: 19 objetos. Categorias: 16 en Persona, 2 en Utensilios de cocina, 1 en Higiene personal. Detalle: 16 persona (Persona); 1 cuchara (Utensilios de cocina); 1 tenedor (Utensilios de cocina); 1 cepillo de dientes (Higiene personal)."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:38:46",
+    "type": "speech_text",
+    "payload": {
+      "text": "Reporte de inventario generado correctamente. Total: 19 objetos. Categorias: 16 en Persona, 2 en Utensilios de cocina, 1 en Higiene personal. Detalle: 16 persona (Persona); 1 cuchara (Utensilios de cocina); 1 tenedor (Utensilios de cocina); 1 cepillo de dientes (Higiene personal).",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:38:46",
+    "type": "gui_log",
+    "payload": "Reporte de inventario generado correctamente. Total: 19 objetos. Categorias: 16 en Persona, 2 en Utensilios de cocina, 1 en Higiene personal. Detalle: 16 persona (Persona); 1 cuchara (Utensilios de cocina); 1 tenedor (Utensilios de cocina); 1 cepillo de dientes (Higiene personal)."
+  },
+  {
+    "timestamp": "2026-06-30T16:39:14",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Reporte de inventario generado correctamente. Total: 19 objetos. Categorias: 16 en Persona, 2 en Utensilios de cocina, 1 en Higiene personal. Detalle: 16 persona (Persona); 1 cuchara (Utensilios de cocina); 1 tenedor (Utensilios de cocina); 1 cepillo de dientes (Higiene personal)."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:39:21",
+    "type": "stt_command",
+    "payload": {
+      "engine": "speech_recognition",
+      "text": "muestra el inventario"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:39:21",
+    "type": "react_trace",
+    "payload": {
+      "thought": "interpretar comando",
+      "action": "inventory",
+      "command": "muestra el inventario",
+      "intent": {
+        "intent": "inventory",
+        "object_name": "",
+        "category": ""
+      }
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:39:21",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta inventario."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:39:21",
+    "type": "react_trace",
+    "payload": {
+      "thought": "responder al usuario",
+      "action": "speak",
+      "result": "Inventario actual: persona | Persona | cantidad: 16 | fuente: YOLOv8 | cuchara | Utensilios de cocina | cantidad: 1 | fuente: YOLOv8 | tenedor | Utensilios de cocina | cantidad: 1 | fuente: YOLOv8 | cepillo de dientes | Higiene personal | cantidad: 1 | fuente: YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:39:21",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Inventario actual: persona | Persona | cantidad: 16 | fuente: YOLOv8 | cuchara | Utensilios de cocina | cantidad: 1 | fuente: YOLOv8 | tenedor | Utensilios de cocina | cantidad: 1 | fuente: YOLOv8 | cepillo de dientes | Higiene personal | cantidad: 1 | fuente: YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:39:21",
+    "type": "speech_text",
+    "payload": {
+      "text": "Inventario actual: persona | Persona | cantidad: 16 | fuente: YOLOv8 | cuchara | Utensilios de cocina | cantidad: 1 | fuente: YOLOv8 | tenedor | Utensilios de cocina | cantidad: 1 | fuente: YOLOv8 | cepillo de dientes | Higiene personal | cantidad: 1 | fuente: YOLOv8",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:39:21",
+    "type": "gui_log",
+    "payload": "Comando: muestra el inventario"
+  },
+  {
+    "timestamp": "2026-06-30T16:39:21",
+    "type": "gui_log",
+    "payload": "Inventario actual: persona | Persona | cantidad: 16 | fuente: YOLOv8 | cuchara | Utensilios de cocina | cantidad: 1 | fuente: YOLOv8 | tenedor | Utensilios de cocina | cantidad: 1 | fuente: YOLOv8 | cepillo de dientes | Higiene personal | cantidad: 1 | fuente: YOLOv8"
+  },
+  {
+    "timestamp": "2026-06-30T16:39:41",
+    "type": "react_trace",
+    "payload": {
+      "thought": "interpretar comando",
+      "action": "register",
+      "command": "Registra los objetos detectados",
+      "intent": {
+        "intent": "register",
+        "object_name": "",
+        "category": ""
+      }
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:39:41",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 17,
+      "last_confidence": 0.9232,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:39:41",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 17."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:39:41",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 17.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:39:41",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9232,
+          "bbox": [
+            0,
+            3,
+            517,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:39:41",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:39:41",
+    "type": "react_trace",
+    "payload": {
+      "thought": "responder al usuario",
+      "action": "speak",
+      "result": "Se registró 1 persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:39:41",
+    "type": "gui_log",
+    "payload": "Se registró 1 persona."
+  },
+  {
+    "timestamp": "2026-06-30T16:43:33",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO ejecuta escaneo del entorno."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T16:43:33",
+    "type": "gui_log",
+    "payload": "Deteccion automatica iniciada: captura y registro cada 5 segundos."
+  },
+  {
+    "timestamp": "2026-07-01T19:14:23",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO ejecuta escaneo del entorno."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:14:23",
+    "type": "gui_log",
+    "payload": "Deteccion automatica iniciada: captura y registro cada 5 segundos."
+  },
+  {
+    "timestamp": "2026-07-01T19:15:25",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8578,
+          "bbox": [
+            0,
+            123,
+            481,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:25",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:25",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:25",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.248,
+      "orientation": -0.142,
+      "message": "Movimiento simulado: cabeza orientada a -0.14."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:25",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 18,
+      "last_confidence": 0.8578,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:25",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 18."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:25",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 18.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:25",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8578,
+          "bbox": [
+            0,
+            123,
+            481,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:25",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:25",
+    "type": "gui_log",
+    "payload": "Se registró 1 persona."
+  },
+  {
+    "timestamp": "2026-07-01T19:15:25",
+    "type": "react_trace",
+    "payload": {
+      "thought": "interpretar comando",
+      "action": "clear",
+      "command": "Limpia el inventario",
+      "intent": {
+        "intent": "clear",
+        "object_name": "",
+        "category": ""
+      }
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:25",
+    "type": "inventory_clear",
+    "payload": {}
+  },
+  {
+    "timestamp": "2026-07-01T19:15:25",
+    "type": "react_trace",
+    "payload": {
+      "thought": "responder al usuario",
+      "action": "speak",
+      "result": "Inventario limpiado correctamente."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:25",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Inventario limpiado correctamente."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:25",
+    "type": "speech_text",
+    "payload": {
+      "text": "Inventario limpiado correctamente.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:25",
+    "type": "gui_log",
+    "payload": "Inventario limpiado correctamente."
+  },
+  {
+    "timestamp": "2026-07-01T19:15:26",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8617,
+          "bbox": [
+            0,
+            148,
+            501,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:26",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:26",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:26",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.217,
+      "orientation": -0.165,
+      "message": "Movimiento simulado: cabeza orientada a -0.16."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:26",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 1,
+      "last_confidence": 0.8617,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:26",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 1."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:26",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 1.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:26",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8617,
+          "bbox": [
+            0,
+            148,
+            501,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:26",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:26",
+    "type": "gui_log",
+    "payload": "Se registró 1 persona."
+  },
+  {
+    "timestamp": "2026-07-01T19:15:31",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8556,
+          "bbox": [
+            29,
+            145,
+            526,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:31",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:31",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:31",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.133,
+      "orientation": -0.145,
+      "message": "Movimiento simulado: cabeza orientada a -0.15."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:31",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 2,
+      "last_confidence": 0.8556,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:31",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 2."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:31",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 2.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:31",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8556,
+          "bbox": [
+            29,
+            145,
+            526,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:31",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:31",
+    "type": "gui_log",
+    "payload": "Se registró 1 persona."
+  },
+  {
+    "timestamp": "2026-07-01T19:15:36",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8627,
+          "bbox": [
+            67,
+            141,
+            517,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:36",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:36",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:36",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.088,
+      "orientation": -0.121,
+      "message": "Movimiento simulado: cabeza orientada a -0.12."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:36",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 3,
+      "last_confidence": 0.8627,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:36",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 3."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:36",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 3.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:36",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8627,
+          "bbox": [
+            67,
+            141,
+            517,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:36",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:36",
+    "type": "gui_log",
+    "payload": "Se registró 1 persona."
+  },
+  {
+    "timestamp": "2026-07-01T19:15:36",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 18."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:37",
+    "type": "nao_action",
+    "payload": {
+      "status": "idle",
+      "action": "NAO vuelve a estado idle."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:37",
+    "type": "gui_log",
+    "payload": "Deteccion automatica detenida."
+  },
+  {
+    "timestamp": "2026-07-01T19:15:41",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Inventario limpiado correctamente."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:48",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 1."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:55",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 2."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:57",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO ejecuta escaneo del entorno."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:15:57",
+    "type": "gui_log",
+    "payload": "Deteccion automatica iniciada: captura y registro cada 5 segundos."
+  },
+  {
+    "timestamp": "2026-07-01T19:16:02",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 3."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:16:02",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.5066,
+          "bbox": [
+            279,
+            43,
+            540,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:16:02",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:16:02",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:16:02",
+    "type": "motor_orientation",
+    "payload": {
+      "target": 0.28,
+      "orientation": 0.097,
+      "message": "Movimiento simulado: cabeza orientada a 0.10."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:16:02",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 4,
+      "last_confidence": 0.5066,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:16:02",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Se registró persona. Cantidad total: 4."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:16:02",
+    "type": "speech_text",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 4.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:16:02",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Se registró 1 persona.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.5066,
+          "bbox": [
+            279,
+            43,
+            540,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:16:02",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:16:02",
+    "type": "gui_log",
+    "payload": "Se registró 1 persona."
+  },
+  {
+    "timestamp": "2026-07-01T19:16:06",
+    "type": "nao_action",
+    "payload": {
+      "status": "idle",
+      "action": "NAO vuelve a estado idle."
+    }
+  },
+  {
+    "timestamp": "2026-07-01T19:16:06",
+    "type": "gui_log",
+    "payload": "Deteccion automatica detenida."
+  },
+  {
+    "timestamp": "2026-07-01T19:16:09",
+    "type": "tts_powershell",
+    "payload": {
+      "text": "Se registró persona. Cantidad total: 4."
+    }
+  }
+]

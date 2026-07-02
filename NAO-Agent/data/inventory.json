@@ -1,0 +1,16 @@
+{
+  "persona": {
+    "name": "persona",
+    "category": "Persona",
+    "count": 44,
+    "last_confidence": 0.802,
+    "source": "YOLOv8"
+  },
+  "cuchara": {
+    "name": "cuchara",
+    "category": "Utensilios de cocina",
+    "count": 3,
+    "last_confidence": 0.4542,
+    "source": "YOLOv8"
+  }
+}

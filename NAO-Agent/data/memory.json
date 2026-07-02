@@ -1,0 +1,4948 @@
+[
+  {
+    "timestamp": "2026-06-30T13:45:16",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO ejecuta escaneo del entorno."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:16",
+    "type": "gui_log",
+    "payload": "Deteccion automatica iniciada: captura y registro cada 5 segundos."
+  },
+  {
+    "timestamp": "2026-06-30T13:45:36",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8981,
+          "bbox": [
+            30,
+            51,
+            572,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:36",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:36",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:36",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.059,
+      "orientation": -0.034,
+      "message": "Movimiento simulado: cabeza orientada a -0.03."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:36",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 1,
+      "last_confidence": 0.8981,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:36",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8981,
+          "bbox": [
+            30,
+            51,
+            572,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:36",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:36",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:36",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:36",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:45:36",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9273,
+          "bbox": [
+            0,
+            27,
+            640,
+            478
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:36",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:36",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:36",
+    "type": "motor_orientation",
+    "payload": {
+      "target": 0.0,
+      "orientation": -0.01,
+      "message": "Movimiento simulado: cabeza orientada a -0.01."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:36",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 2,
+      "last_confidence": 0.9273,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:36",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9273,
+          "bbox": [
+            0,
+            27,
+            640,
+            478
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:36",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:36",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:36",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:36",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:45:41",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9198,
+          "bbox": [
+            0,
+            57,
+            635,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:41",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:41",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:41",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.008,
+      "orientation": -0.013,
+      "message": "Movimiento simulado: cabeza orientada a -0.01."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:41",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 3,
+      "last_confidence": 0.9198,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:42",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9198,
+          "bbox": [
+            0,
+            57,
+            635,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:42",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:42",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:42",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:42",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:45:47",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9248,
+          "bbox": [
+            23,
+            56,
+            637,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:47",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:47",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:47",
+    "type": "motor_orientation",
+    "payload": {
+      "target": 0.031,
+      "orientation": 0.012,
+      "message": "Movimiento simulado: cabeza orientada a 0.01."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:47",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 4,
+      "last_confidence": 0.9248,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:47",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9248,
+          "bbox": [
+            23,
+            56,
+            637,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:47",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:47",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:47",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:47",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:45:52",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9015,
+          "bbox": [
+            0,
+            3,
+            585,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:52",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:52",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:52",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.086,
+      "orientation": -0.048,
+      "message": "Movimiento simulado: cabeza orientada a -0.05."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:52",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 5,
+      "last_confidence": 0.9015,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:52",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9015,
+          "bbox": [
+            0,
+            3,
+            585,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:52",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:52",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:52",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:52",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:45:57",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8777,
+          "bbox": [
+            1,
+            19,
+            584,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:57",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:57",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:57",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.086,
+      "orientation": -0.061,
+      "message": "Movimiento simulado: cabeza orientada a -0.06."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:57",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 6,
+      "last_confidence": 0.8777,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:57",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8777,
+          "bbox": [
+            1,
+            19,
+            584,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:57",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:57",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:57",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:45:57",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:46:02",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9108,
+          "bbox": [
+            2,
+            16,
+            569,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:02",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:02",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:02",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.108,
+      "orientation": -0.086,
+      "message": "Movimiento simulado: cabeza orientada a -0.09."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:02",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 7,
+      "last_confidence": 0.9108,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:02",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9108,
+          "bbox": [
+            2,
+            16,
+            569,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:02",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:02",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:02",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:02",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:46:07",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9014,
+          "bbox": [
+            10,
+            38,
+            550,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:07",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:07",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:07",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.125,
+      "orientation": -0.107,
+      "message": "Movimiento simulado: cabeza orientada a -0.11."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:07",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 8,
+      "last_confidence": 0.9014,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:07",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9014,
+          "bbox": [
+            10,
+            38,
+            550,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:07",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:07",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:07",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:07",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:46:12",
+    "type": "vision_detection",
+    "payload": {
+      "count": 2,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.6545,
+          "bbox": [
+            39,
+            33,
+            477,
+            480
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.5314,
+          "bbox": [
+            8,
+            28,
+            632,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:12",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado. Detecto multiples objetos. Recomiendo clasificarlos y registrarlos.",
+      "count": 2
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:12",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:12",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.194,
+      "orientation": -0.157,
+      "message": "Movimiento simulado: cabeza orientada a -0.16."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:12",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 9,
+      "last_confidence": 0.6545,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:12",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 10,
+      "last_confidence": 0.5314,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:12",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "2 persona registrados.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.6545,
+          "bbox": [
+            39,
+            33,
+            477,
+            480
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.5314,
+          "bbox": [
+            8,
+            28,
+            632,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:12",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:12",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: 2 persona registrados."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:12",
+    "type": "speech_text",
+    "payload": {
+      "text": "2 persona registrados.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:12",
+    "type": "gui_log",
+    "payload": "2 persona registrados."
+  },
+  {
+    "timestamp": "2026-06-30T13:46:17",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8969,
+          "bbox": [
+            11,
+            35,
+            551,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:17",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:17",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:17",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.122,
+      "orientation": -0.134,
+      "message": "Movimiento simulado: cabeza orientada a -0.13."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:17",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 11,
+      "last_confidence": 0.8969,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:17",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8969,
+          "bbox": [
+            11,
+            35,
+            551,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:17",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:17",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:17",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:17",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:46:22",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.921,
+          "bbox": [
+            0,
+            26,
+            565,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:22",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:22",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:22",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.117,
+      "orientation": -0.133,
+      "message": "Movimiento simulado: cabeza orientada a -0.13."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:22",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 12,
+      "last_confidence": 0.921,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:22",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.921,
+          "bbox": [
+            0,
+            26,
+            565,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:22",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:22",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:22",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:22",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:46:27",
+    "type": "vision_detection",
+    "payload": {
+      "count": 2,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.7091,
+          "bbox": [
+            0,
+            154,
+            438,
+            478
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.469,
+          "bbox": [
+            0,
+            170,
+            318,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:27",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado. Detecto multiples objetos. Recomiendo clasificarlos y registrarlos.",
+      "count": 2
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:27",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:27",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.316,
+      "orientation": -0.243,
+      "message": "Movimiento simulado: cabeza orientada a -0.24."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:27",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 13,
+      "last_confidence": 0.7091,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:27",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 14,
+      "last_confidence": 0.469,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:27",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "2 persona registrados.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.7091,
+          "bbox": [
+            0,
+            154,
+            438,
+            478
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.469,
+          "bbox": [
+            0,
+            170,
+            318,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:27",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:27",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: 2 persona registrados."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:27",
+    "type": "speech_text",
+    "payload": {
+      "text": "2 persona registrados.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:27",
+    "type": "gui_log",
+    "payload": "2 persona registrados."
+  },
+  {
+    "timestamp": "2026-06-30T13:46:32",
+    "type": "vision_detection",
+    "payload": {
+      "count": 0,
+      "detections": []
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:32",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "No detecto objetos de interes. Puedes intentar con otra imagen o registrar manualmente.",
+      "count": 0
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:32",
+    "type": "gui_log",
+    "payload": "No detecto objetos de interes. Puedes intentar con otra imagen o registrar manualmente."
+  },
+  {
+    "timestamp": "2026-06-30T13:46:37",
+    "type": "vision_detection",
+    "payload": {
+      "count": 3,
+      "detections": [
+        {
+          "yolo_class": "spoon",
+          "name_es": "cuchara",
+          "confidence": 0.361,
+          "bbox": [
+            271,
+            31,
+            323,
+            234
+          ],
+          "category": "Utensilios de cocina",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "spoon",
+          "name_es": "cuchara",
+          "confidence": 0.3181,
+          "bbox": [
+            271,
+            31,
+            323,
+            144
+          ],
+          "category": "Utensilios de cocina",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.3036,
+          "bbox": [
+            0,
+            29,
+            481,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:37",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado. Detecto utensilios de cocina. Puedo registrarlos en el inventario. Detecto multiples objetos. Recomiendo clasificarlos y registrarlos.",
+      "count": 3
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:37",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: cuchara."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:37",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.072,
+      "orientation": -0.136,
+      "message": "Movimiento simulado: cabeza orientada a -0.14."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:37",
+    "type": "inventory_register",
+    "payload": {
+      "name": "cuchara",
+      "category": "Utensilios de cocina",
+      "count": 1,
+      "last_confidence": 0.361,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:37",
+    "type": "inventory_register",
+    "payload": {
+      "name": "cuchara",
+      "category": "Utensilios de cocina",
+      "count": 2,
+      "last_confidence": 0.3181,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:37",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 15,
+      "last_confidence": 0.3036,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:37",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "2 cuchara y persona registrados.",
+      "detections": [
+        {
+          "yolo_class": "spoon",
+          "name_es": "cuchara",
+          "confidence": 0.361,
+          "bbox": [
+            271,
+            31,
+            323,
+            234
+          ],
+          "category": "Utensilios de cocina",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "spoon",
+          "name_es": "cuchara",
+          "confidence": 0.3181,
+          "bbox": [
+            271,
+            31,
+            323,
+            144
+          ],
+          "category": "Utensilios de cocina",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.3036,
+          "bbox": [
+            0,
+            29,
+            481,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:37",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: cuchara."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:37",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: 2 cuchara y persona registrados."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:37",
+    "type": "speech_text",
+    "payload": {
+      "text": "2 cuchara y persona registrados.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:37",
+    "type": "gui_log",
+    "payload": "2 cuchara y persona registrados."
+  },
+  {
+    "timestamp": "2026-06-30T13:46:42",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9289,
+          "bbox": [
+            0,
+            5,
+            639,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:42",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:42",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:42",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.002,
+      "orientation": -0.081,
+      "message": "Movimiento simulado: cabeza orientada a -0.08."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:42",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 16,
+      "last_confidence": 0.9289,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:42",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9289,
+          "bbox": [
+            0,
+            5,
+            639,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:42",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:42",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:43",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:43",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:46:47",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9082,
+          "bbox": [
+            0,
+            3,
+            637,
+            478
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:47",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:47",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:47",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.005,
+      "orientation": -0.053,
+      "message": "Movimiento simulado: cabeza orientada a -0.05."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:48",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 17,
+      "last_confidence": 0.9082,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:48",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9082,
+          "bbox": [
+            0,
+            3,
+            637,
+            478
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:48",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:48",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:48",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:48",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:46:53",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9148,
+          "bbox": [
+            44,
+            85,
+            557,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:53",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:53",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:53",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.061,
+      "orientation": -0.066,
+      "message": "Movimiento simulado: cabeza orientada a -0.07."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:53",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 18,
+      "last_confidence": 0.9148,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:53",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9148,
+          "bbox": [
+            44,
+            85,
+            557,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:53",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:53",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:53",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:53",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:46:58",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.905,
+          "bbox": [
+            23,
+            83,
+            637,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:58",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:58",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:58",
+    "type": "motor_orientation",
+    "payload": {
+      "target": 0.031,
+      "orientation": -0.011,
+      "message": "Movimiento simulado: cabeza orientada a -0.01."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:58",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 19,
+      "last_confidence": 0.905,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:58",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.905,
+          "bbox": [
+            23,
+            83,
+            637,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:58",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:58",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:58",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:46:58",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:47:00",
+    "type": "nao_action",
+    "payload": {
+      "status": "idle",
+      "action": "NAO vuelve a estado idle."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:47:00",
+    "type": "gui_log",
+    "payload": "Deteccion automatica detenida."
+  },
+  {
+    "timestamp": "2026-06-30T13:47:18",
+    "type": "react_trace",
+    "payload": {
+      "thought": "interpretar comando",
+      "action": "report",
+      "command": "Genera reporte del inventario",
+      "intent": {
+        "intent": "report",
+        "object_name": "",
+        "category": ""
+      }
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:47:18",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta inventario."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:47:18",
+    "type": "react_trace",
+    "payload": {
+      "thought": "responder al usuario",
+      "action": "speak",
+      "result": "Reporte de inventario generado correctamente. Total: 21 objetos. Categorias: 19 en Persona, 2 en Utensilios de cocina. Detalle: 19 persona (Persona); 2 cuchara (Utensilios de cocina)."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:47:18",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Reporte de inventario generado correctamente. Total: 21 objetos. Categorias: 19 en Persona, 2 en Utensilios de cocina. Detalle: 19 persona (Persona); 2 cuchara (Utensilios de cocina)."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:47:18",
+    "type": "speech_text",
+    "payload": {
+      "text": "Reporte de inventario generado correctamente. Total: 21 objetos. Categorias: 19 en Persona, 2 en Utensilios de cocina. Detalle: 19 persona (Persona); 2 cuchara (Utensilios de cocina).",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:47:18",
+    "type": "gui_log",
+    "payload": "Reporte de inventario generado correctamente. Total: 21 objetos. Categorias: 19 en Persona, 2 en Utensilios de cocina. Detalle: 19 persona (Persona); 2 cuchara (Utensilios de cocina)."
+  },
+  {
+    "timestamp": "2026-06-30T13:48:38",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO ejecuta escaneo del entorno."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:48:38",
+    "type": "gui_log",
+    "payload": "Deteccion automatica iniciada: captura y registro cada 5 segundos."
+  },
+  {
+    "timestamp": "2026-06-30T13:48:43",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9258,
+          "bbox": [
+            55,
+            86,
+            632,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:48:43",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:48:43",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:48:43",
+    "type": "motor_orientation",
+    "payload": {
+      "target": 0.073,
+      "orientation": 0.029,
+      "message": "Movimiento simulado: cabeza orientada a 0.03."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:48:43",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 20,
+      "last_confidence": 0.9258,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:48:43",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9258,
+          "bbox": [
+            55,
+            86,
+            632,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:48:43",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:48:43",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:48:43",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:48:43",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:48:47",
+    "type": "nao_action",
+    "payload": {
+      "status": "idle",
+      "action": "NAO vuelve a estado idle."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:48:47",
+    "type": "gui_log",
+    "payload": "Deteccion automatica detenida."
+  },
+  {
+    "timestamp": "2026-06-30T13:50:34",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO ejecuta escaneo del entorno."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:34",
+    "type": "gui_log",
+    "payload": "Deteccion automatica iniciada: captura y registro cada 5 segundos."
+  },
+  {
+    "timestamp": "2026-06-30T13:50:39",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9106,
+          "bbox": [
+            40,
+            183,
+            437,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:39",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:39",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:39",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.255,
+      "orientation": -0.139,
+      "message": "Movimiento simulado: cabeza orientada a -0.14."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:39",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 21,
+      "last_confidence": 0.9106,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:39",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9106,
+          "bbox": [
+            40,
+            183,
+            437,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:39",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:40",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:40",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:40",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:50:44",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8514,
+          "bbox": [
+            0,
+            168,
+            423,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:44",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:44",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:44",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.339,
+      "orientation": -0.227,
+      "message": "Movimiento simulado: cabeza orientada a -0.23."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:44",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 22,
+      "last_confidence": 0.8514,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:44",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8514,
+          "bbox": [
+            0,
+            168,
+            423,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:44",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:45",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:45",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:45",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:50:49",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8521,
+          "bbox": [
+            0,
+            168,
+            427,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:49",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:49",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:50",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.333,
+      "orientation": -0.274,
+      "message": "Movimiento simulado: cabeza orientada a -0.27."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:50",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 23,
+      "last_confidence": 0.8521,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:50",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8521,
+          "bbox": [
+            0,
+            168,
+            427,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:50",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:50",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:50",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:50",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:50:55",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.7696,
+          "bbox": [
+            4,
+            170,
+            404,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:55",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:55",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:55",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.363,
+      "orientation": -0.323,
+      "message": "Movimiento simulado: cabeza orientada a -0.32."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:55",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 24,
+      "last_confidence": 0.7696,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:55",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.7696,
+          "bbox": [
+            4,
+            170,
+            404,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:55",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:55",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:55",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:50:55",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:51:00",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8961,
+          "bbox": [
+            22,
+            104,
+            520,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:00",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:00",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:00",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.153,
+      "orientation": -0.228,
+      "message": "Movimiento simulado: cabeza orientada a -0.23."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:00",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 25,
+      "last_confidence": 0.8961,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:00",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8961,
+          "bbox": [
+            22,
+            104,
+            520,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:00",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:00",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:00",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:00",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:51:05",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9004,
+          "bbox": [
+            37,
+            50,
+            547,
+            480
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:05",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:05",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:05",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.088,
+      "orientation": -0.172,
+      "message": "Movimiento simulado: cabeza orientada a -0.17."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:05",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 26,
+      "last_confidence": 0.9004,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:05",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9004,
+          "bbox": [
+            37,
+            50,
+            547,
+            480
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:05",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:05",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:05",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:05",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:51:10",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.843,
+          "bbox": [
+            28,
+            45,
+            569,
+            478
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:10",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:10",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:10",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.067,
+      "orientation": -0.131,
+      "message": "Movimiento simulado: cabeza orientada a -0.13."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:10",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 27,
+      "last_confidence": 0.843,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:10",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.843,
+          "bbox": [
+            28,
+            45,
+            569,
+            478
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:10",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:10",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:10",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:10",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:51:15",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8928,
+          "bbox": [
+            6,
+            36,
+            571,
+            480
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:15",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:15",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:15",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.098,
+      "orientation": -0.125,
+      "message": "Movimiento simulado: cabeza orientada a -0.13."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:15",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 28,
+      "last_confidence": 0.8928,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:15",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8928,
+          "bbox": [
+            6,
+            36,
+            571,
+            480
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:15",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:15",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:15",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:15",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:51:20",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8899,
+          "bbox": [
+            6,
+            13,
+            573,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:20",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:20",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:20",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.095,
+      "orientation": -0.113,
+      "message": "Movimiento simulado: cabeza orientada a -0.11."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:20",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 29,
+      "last_confidence": 0.8899,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:20",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8899,
+          "bbox": [
+            6,
+            13,
+            573,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:20",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:20",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:20",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:20",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:51:25",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8459,
+          "bbox": [
+            20,
+            4,
+            533,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:25",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:25",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:25",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.136,
+      "orientation": -0.13,
+      "message": "Movimiento simulado: cabeza orientada a -0.13."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:25",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 30,
+      "last_confidence": 0.8459,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:25",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8459,
+          "bbox": [
+            20,
+            4,
+            533,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:25",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:25",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:25",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:25",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:51:30",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8924,
+          "bbox": [
+            2,
+            11,
+            534,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:30",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:30",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:30",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.162,
+      "orientation": -0.148,
+      "message": "Movimiento simulado: cabeza orientada a -0.15."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:30",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 31,
+      "last_confidence": 0.8924,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:30",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8924,
+          "bbox": [
+            2,
+            11,
+            534,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:30",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:30",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:30",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:30",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:51:35",
+    "type": "vision_detection",
+    "payload": {
+      "count": 3,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.6498,
+          "bbox": [
+            2,
+            18,
+            542,
+            480
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.5262,
+          "bbox": [
+            213,
+            18,
+            529,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "spoon",
+          "name_es": "cuchara",
+          "confidence": 0.4542,
+          "bbox": [
+            298,
+            19,
+            362,
+            294
+          ],
+          "category": "Utensilios de cocina",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:35",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado. Detecto utensilios de cocina. Puedo registrarlos en el inventario. Detecto multiples objetos. Recomiendo clasificarlos y registrarlos.",
+      "count": 3
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:35",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:35",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.15,
+      "orientation": -0.148,
+      "message": "Movimiento simulado: cabeza orientada a -0.15."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:35",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 32,
+      "last_confidence": 0.6498,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:35",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 33,
+      "last_confidence": 0.5262,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:35",
+    "type": "inventory_register",
+    "payload": {
+      "name": "cuchara",
+      "category": "Utensilios de cocina",
+      "count": 3,
+      "last_confidence": 0.4542,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:35",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "2 persona y cuchara registrados.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.6498,
+          "bbox": [
+            2,
+            18,
+            542,
+            480
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.5262,
+          "bbox": [
+            213,
+            18,
+            529,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        },
+        {
+          "yolo_class": "spoon",
+          "name_es": "cuchara",
+          "confidence": 0.4542,
+          "bbox": [
+            298,
+            19,
+            362,
+            294
+          ],
+          "category": "Utensilios de cocina",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:35",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:35",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: 2 persona y cuchara registrados."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:35",
+    "type": "speech_text",
+    "payload": {
+      "text": "2 persona y cuchara registrados.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:35",
+    "type": "gui_log",
+    "payload": "2 persona y cuchara registrados."
+  },
+  {
+    "timestamp": "2026-06-30T13:51:40",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8636,
+          "bbox": [
+            2,
+            19,
+            583,
+            480
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:40",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:40",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:40",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.086,
+      "orientation": -0.115,
+      "message": "Movimiento simulado: cabeza orientada a -0.11."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:40",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 34,
+      "last_confidence": 0.8636,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:40",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8636,
+          "bbox": [
+            2,
+            19,
+            583,
+            480
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:40",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:40",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:40",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:40",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:51:45",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8681,
+          "bbox": [
+            0,
+            2,
+            622,
+            480
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:45",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:45",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:45",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.028,
+      "orientation": -0.073,
+      "message": "Movimiento simulado: cabeza orientada a -0.07."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:45",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 35,
+      "last_confidence": 0.8681,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:45",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8681,
+          "bbox": [
+            0,
+            2,
+            622,
+            480
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:45",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:45",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:45",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:45",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:51:50",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8718,
+          "bbox": [
+            0,
+            3,
+            607,
+            480
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:50",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:50",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:50",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.052,
+      "orientation": -0.069,
+      "message": "Movimiento simulado: cabeza orientada a -0.07."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:50",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 36,
+      "last_confidence": 0.8718,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:50",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8718,
+          "bbox": [
+            0,
+            3,
+            607,
+            480
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:50",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:50",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:50",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:51",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:51:55",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8446,
+          "bbox": [
+            5,
+            19,
+            562,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:55",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:55",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:56",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.114,
+      "orientation": -0.096,
+      "message": "Movimiento simulado: cabeza orientada a -0.10."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:56",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 37,
+      "last_confidence": 0.8446,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:56",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8446,
+          "bbox": [
+            5,
+            19,
+            562,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:56",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:56",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:56",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:51:56",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:52:01",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9081,
+          "bbox": [
+            0,
+            19,
+            574,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:01",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:01",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:01",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.103,
+      "orientation": -0.095,
+      "message": "Movimiento simulado: cabeza orientada a -0.10."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:01",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 38,
+      "last_confidence": 0.9081,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:01",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.9081,
+          "bbox": [
+            0,
+            19,
+            574,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:01",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:01",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:01",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:01",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:52:06",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8741,
+          "bbox": [
+            0,
+            39,
+            570,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:06",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:06",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:06",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.109,
+      "orientation": -0.103,
+      "message": "Movimiento simulado: cabeza orientada a -0.10."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:06",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 39,
+      "last_confidence": 0.8741,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:06",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8741,
+          "bbox": [
+            0,
+            39,
+            570,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:06",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:06",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:06",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:06",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:52:11",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8467,
+          "bbox": [
+            182,
+            222,
+            413,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:11",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:11",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:11",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.07,
+      "orientation": -0.083,
+      "message": "Movimiento simulado: cabeza orientada a -0.08."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:11",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 40,
+      "last_confidence": 0.8467,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:11",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8467,
+          "bbox": [
+            182,
+            222,
+            413,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:11",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:11",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:11",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:11",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:52:16",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.872,
+          "bbox": [
+            187,
+            223,
+            427,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:16",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:16",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:16",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.041,
+      "orientation": -0.062,
+      "message": "Movimiento simulado: cabeza orientada a -0.06."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:16",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 41,
+      "last_confidence": 0.872,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:16",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.872,
+          "bbox": [
+            187,
+            223,
+            427,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:16",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:16",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:16",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:16",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:52:21",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8447,
+          "bbox": [
+            204,
+            222,
+            446,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:21",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:21",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:21",
+    "type": "motor_orientation",
+    "payload": {
+      "target": 0.016,
+      "orientation": -0.021,
+      "message": "Movimiento simulado: cabeza orientada a -0.02."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:21",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 42,
+      "last_confidence": 0.8447,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:21",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8447,
+          "bbox": [
+            204,
+            222,
+            446,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:21",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:21",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:21",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:21",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:52:26",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8382,
+          "bbox": [
+            196,
+            235,
+            428,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:26",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:26",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:26",
+    "type": "motor_orientation",
+    "payload": {
+      "target": -0.025,
+      "orientation": -0.028,
+      "message": "Movimiento simulado: cabeza orientada a -0.03."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:26",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 43,
+      "last_confidence": 0.8382,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:26",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.8382,
+          "bbox": [
+            196,
+            235,
+            428,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:26",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:26",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:26",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:26",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:52:31",
+    "type": "vision_detection",
+    "payload": {
+      "count": 1,
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.802,
+          "bbox": [
+            195,
+            233,
+            449,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:31",
+    "type": "orchestrator_perception",
+    "payload": {
+      "decision": "Detecto una persona. Modo interaccion humano-robot activado.",
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:31",
+    "type": "nao_action",
+    "payload": {
+      "status": "scanning",
+      "action": "NAO mira el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:31",
+    "type": "motor_orientation",
+    "payload": {
+      "target": 0.006,
+      "orientation": -0.005,
+      "message": "Movimiento simulado: cabeza orientada a -0.01."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:31",
+    "type": "inventory_register",
+    "payload": {
+      "name": "persona",
+      "category": "Persona",
+      "count": 44,
+      "last_confidence": 0.802,
+      "source": "YOLOv8"
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:31",
+    "type": "auto_inventory_register",
+    "payload": {
+      "message": "Persona registrado.",
+      "detections": [
+        {
+          "yolo_class": "person",
+          "name_es": "persona",
+          "confidence": 0.802,
+          "bbox": [
+            195,
+            233,
+            449,
+            479
+          ],
+          "category": "Persona",
+          "source": "YOLOv8",
+          "learned": false
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:31",
+    "type": "nao_action",
+    "payload": {
+      "status": "pointing",
+      "action": "NAO senala el objeto: persona."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:31",
+    "type": "nao_action",
+    "payload": {
+      "status": "speaking",
+      "action": "NAO reporta: Persona registrado."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:31",
+    "type": "speech_text",
+    "payload": {
+      "text": "Persona registrado.",
+      "tts_available": true
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:31",
+    "type": "gui_log",
+    "payload": "Persona registrado."
+  },
+  {
+    "timestamp": "2026-06-30T13:52:33",
+    "type": "nao_action",
+    "payload": {
+      "status": "idle",
+      "action": "NAO vuelve a estado idle."
+    }
+  },
+  {
+    "timestamp": "2026-06-30T13:52:33",
+    "type": "gui_log",
+    "payload": "Deteccion automatica detenida."
+  },
+  {
+    "timestamp": "2026-06-30T13:52:37",
+    "type": "stt_unavailable",
+    "payload": "speech_recognition no instalado"
+  },
+  {
+    "timestamp": "2026-06-30T13:52:46",
+    "type": "gui_log",
+    "payload": "No pude entender audio. Usa el campo de texto o revisa microfono/STT."
+  }
+]
