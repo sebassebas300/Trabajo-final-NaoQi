@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+build/
+dist/
+*.log
+logs/
+*.broken
+*.spec.bak

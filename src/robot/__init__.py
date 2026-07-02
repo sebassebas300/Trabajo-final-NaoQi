@@ -1,0 +1,1 @@
+"""NAO adapter package."""
